@@ -1,4 +1,4 @@
-* [Home](wiki)
+* [Home]()
 * [Achitecture](Architecture)
 * User stories
   * [Basic content items component](Basic-content-items-component)
