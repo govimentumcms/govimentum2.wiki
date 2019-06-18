@@ -1,5 +1,5 @@
-* Home
-* Architecture
+* [Home](/)
+* [Achitecture](Architecture)
 * User stories
   * Basic content items component
   * Documents component
