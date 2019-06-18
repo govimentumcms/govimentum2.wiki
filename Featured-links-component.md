@@ -1,0 +1,1 @@
+# ¿What is a Featured links component?
